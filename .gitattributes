@@ -1,0 +1,2 @@
+# El .bat necesita CRLF: se guarda tal cual, sin convertir
+*.bat -text
